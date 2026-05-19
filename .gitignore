@@ -1,0 +1,34 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Virtual environments
+blog-env/
+venv/
+env/
+.venv/
+
+# Local SQLite database — never commit live data
+blog.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Local secret files
+.env
+.env.*
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
